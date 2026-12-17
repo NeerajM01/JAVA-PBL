@@ -1,8 +1,6 @@
-# Compiled Java files
+# Java build output
+out/
 *.class
-
-# Maven build output
-target/
 
 # IDE files
 .idea/
