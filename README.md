@@ -109,7 +109,3 @@ The duty cycle is an approximate fraction of rated power used on average. These 
 | Custom | User-defined load factor |
 
 The default rates (₹7 Domestic and ₹10 Commercial) are placeholders. Enter the rate applicable to your electricity tariff. Actual consumption and bills may differ.
-
-## License
-
-No license has been specified yet.
